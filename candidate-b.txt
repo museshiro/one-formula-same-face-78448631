@@ -1,0 +1,9 @@
+5-CLAUSE LOCK: same order; only 4 changes.
+1 FACE: Tomas,34,Afro-Peruvian; square jaw; close amber eyes, heavy brows; broad flat nose, freckled bridge; tooth gap; scar, left brow; cropped coils; boxed grey-flecked beard; matte brown skin.
+2 STYLE: 2-ink risograph, teal+fluorescent orange, halftone dots, misregistration <1mm, flat shapes only.
+3 LIGHT: softbox camera-left 30deg, 4500K, no fill, contrast 3:1, hard shadow camera-right, cream ground #F2E8CF.
+4 SLOTS [SCENE=harbour][POSE=arms crossed][WARDROBE=orange oilskin][CAMERA=35mm low angle]: defaults; swap 1/time.
+5 BAN: no extra people, filter, blue sky, photorealism, text.
+SCENES (1,2,3,5 same): A mending nets; B rooftop garden, linen shirt; C gym close-up, towelled shoulder: scar/gap/freckles/ink/shadow hold.
+CHECK pass/fail: flip: scar left brow? squint: shadow camera-right? teal/orange/cream only? dots, no gradient? gap when smiling? 5 fingers/hand? Fail: reroll 4.
+REUSE: new character: rewrite 1; 2,3,5+defaults stay.
